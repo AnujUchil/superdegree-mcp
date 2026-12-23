@@ -1,0 +1,9 @@
+{
+  "name": "superdegree",
+  "description": "Narrated walkthrough videos and written guides of your web app, recorded by an agent in a real browser. Adds the Superdegree MCP server and its skill.",
+  "version": "1.0.0",
+  "author": { "name": "Superdegree", "url": "https://super.degree" },
+  "homepage": "https://super.degree",
+  "repository": "https://github.com/AnujUchil/superdegree-mcp",
+  "keywords": ["video", "walkthrough", "tutorial", "product demo", "screen recording", "documentation", "mcp"]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Superdegree"
+  short_description: "Create editable video tutorials and reuse series designs"
+  default_prompt: "Use $superdegree to create an editable narrated tutorial in my existing series."

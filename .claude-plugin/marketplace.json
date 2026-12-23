@@ -1,0 +1,11 @@
+{
+  "name": "superdegree",
+  "owner": { "name": "Superdegree", "url": "https://super.degree" },
+  "plugins": [
+    {
+      "name": "superdegree",
+      "source": "./",
+      "description": "Narrated walkthrough videos and written guides of your web app, recorded by an agent in a real browser."
+    }
+  ]
+}

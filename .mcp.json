@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "superdegree": {
+      "type": "http",
+      "url": "https://app.super.degree/api/mcp"
+    }
+  }
+}
